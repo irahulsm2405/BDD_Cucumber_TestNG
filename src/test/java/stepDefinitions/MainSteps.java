@@ -2,6 +2,8 @@ package stepDefinitions;
 
 import java.util.List;
 
+import org.testng.Assert;
+
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -68,5 +70,8 @@ public class MainSteps {
 	@Then("Login is succssfull")
 	public void login_is_succssfull() {
 	    System.out.println("Login successful");
+	    
+	    // This has been added for checking failed reports. Uncomment to see how a failed report looks like
+	    //Assert.assertTrue(false);
 	}
 }

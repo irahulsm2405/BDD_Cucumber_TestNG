@@ -41,3 +41,6 @@ When User signup into application
 |Test|
 |netbanking@test.com|
 |000|
+
+# This is added to test the dry run logic. Uncomment to see
+# And Here the step will fail
