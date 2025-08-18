@@ -15,7 +15,7 @@ When User signup into application
 |rahul@test.com|
 |123|
 
-@DebitUserLogin
+@DebitUserLogin @DebitCardUserLogin 
 Scenario: User page default signup
 Given User is on signup page
 When User signup into application
@@ -24,7 +24,7 @@ When User signup into application
 |debit@test.com|
 |456|
 
-@CreditUserLogin
+@CreditUserLogin 
 Scenario: User page default signup
 Given User is on signup page
 When User signup into application

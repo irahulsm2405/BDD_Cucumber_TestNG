@@ -47,5 +47,39 @@ public class Hooks {
 		System.out.println("I am @After with parameter and I run only after scenario marked @UserLogin");
 		System.out.println(" ");
 	}
+	
+	@Before("@DebitUserLogin and @DebitCardUserLogin")
+	public void userAndDebitInit() {
+		System.out.println(" ");
+		System.out.println("I am @Before with parameter and I run only before scenario marked with @DebitUserLogin and @DebitCardUserLogin");
+	}
+	
+	@After("@CreditUserLogin or @NetBankingLogin")
+	public void userAndDebitCleanup() {
+		System.out.println("I am @After with parameter and I run only after scenario marked with @CreditUserLogin or @NetBankingLogin");
+		System.out.println(" ");
+	}
+	
+	// For before with order, the lowest number will run first. e.g 1 -> 2 -> 3
+	@Before(order = 1)
+	public void before1() {
+	    System.out.println("I am before hook with order 1");
+	}
+
+	@Before(order = 2)
+	public void before2() {
+	    System.out.println("I am before hook with order 2");
+	}
+	
+	// For after with order, the lowest number will run last. e.g 3 -> 2 -> 1
+	@After(order = 2)
+	public void after2() {
+	    System.out.println("I am after hook with order 2");
+	}
+	@After(order = 1)
+	public void after1() {
+	    System.out.println("I am after hook with order 1");
+	    System.out.println(" ");
+	}
     
 }
